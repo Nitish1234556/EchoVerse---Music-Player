@@ -15,7 +15,9 @@
 - **CSS3** – Styling and responsive layout  
 - **JavaScript (ES6)** – Functionality and interactivity  
 
-## You can access the web page using link in discription.
+> ⚠️ **Note:**  
+> You can access the live web page using the link provided in the **repository description**.  
+
 
 ## 🚀 Usage
 - Open the app in your browser  
